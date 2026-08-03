@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/baner.png" width="100%"/>
+<img src="./baner.png" width="100%"/>
 
 <img src="https://img.shields.io/badge/⭐_STARS-29-5DC1FD?style=for-the-badge&labelColor=0A0F14" />
 <img src="https://img.shields.io/badge/🍴_FORKS-4-5DC1FD?style=for-the-badge&labelColor=0A0F14" />
@@ -55,7 +55,7 @@ Cada bot que construyo combina **funcionalidad, estética y estabilidad**, busca
 
 <div align="center">
 
-<img src="./assets/puño.png" width="70%"/>
+<img src="./puño.png" width="70%"/>
 
 <sub>💥 Un plugin a la vez, un golpe a la vez</sub>
 
